@@ -1,0 +1,132 @@
+/* Dark Theme */
+body {
+    background-color: #001f3f; /* Navy blue */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.stApp {
+    background-color: #001f3f;
+}
+
+.highlight {
+    background-color: #ff4500; /* Orange highlight */
+    color: #000;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.btn-primary {
+    background-color: #ff4500;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #e03e00;
+}
+
+/* Box Style for Forms/Sections */
+.box {
+    background-color: #111; /* Dark box */
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Hero Section Divs (Floating Effect) */
+.hero-div {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+    opacity: 0.9;
+    border-radius: 10px;
+}
+
+.hero-text {
+    text-align: center;
+    font-size: 2em;
+    color: #ff4500;
+    margin: 20px 0;
+}
+
+/* Logo Box/Grid */
+.logo-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #111;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.logo-box img {
+    height: 40px;
+    margin: 0 15px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.logo-box img:hover {
+    opacity: 1;
+}
+
+/* Light Theme */
+.light-theme {
+    background-color: #f0f0f0 !important;
+    color: #000 !important;
+}
+
+.light-theme .box {
+    background-color: #fff;
+    border-color: #ddd;
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    z-index: 1000;
+}
+
+/* FAQ Boxes */
+.faq-box {
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #111;
+}
+
+.faq-box summary {
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #222;
+}
+
+.faq-box p {
+    padding: 15px;
+}
+
+/* Login Form Box */
+.login-box {
+    max-width: 400px;
+    margin: 0 auto;
+}
